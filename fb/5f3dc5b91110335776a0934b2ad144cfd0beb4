@@ -1,0 +1,22 @@
+.gitignore
+  h_0b5caf7ef38889 1-4
+LICENSE
+  h_0b5caf7ef38889 1-21
+README.md
+  h_0b5caf7ef38889 1-34
+extension.toml
+  h_0b5caf7ef38889 1-7
+themes/clear-glass.json
+  h_0b5caf7ef38889 1-851
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fb5f3dc5b91110335776a0934b2ad144cfd0beb4",
+  "prompts": {},
+  "humans": {
+    "h_0b5caf7ef38889": {
+      "author": "jack2000-dev <jackwforwork@gmail.com>"
+    }
+  }
+}
