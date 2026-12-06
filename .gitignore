@@ -1,0 +1,4 @@
+local/
+skills/
+.DS_Store
+.env
